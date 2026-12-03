@@ -19,10 +19,16 @@
 
 /* ── ABOUT ── */
 .about-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 5rem; align-items: center; }
-.about-portrait-wrap { position: relative; }
-.about-portrait {
+.about-portrait-wrap {
+  position: relative;
+  width: min(100%, 66vw, 18rem);
+  justify-self: center;
+}
+.about-portrait-wrap > .about-portrait {
+  display: block;
   width: 100%;
-  aspect-ratio: 3/4;
+  height: auto;
+  aspect-ratio: auto;
   object-fit: cover;
   object-position: center 18%;
   border-radius: var(--radius-sm);
