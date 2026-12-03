@@ -5,8 +5,47 @@
 // ═══════════════════════════════════════════════════════════════
 
 const SITE_DATA = {
-  listingsVerifiedDate: "2026-10-14",
+  listingsVerifiedDate: "2026-12-03",
   homes: [
+  {
+    "mls": "1363498",
+    "address": "2340 Avon Circle, Sevierville, TN 37876",
+    "price": "$319,900",
+    "badge": "New",
+    "beds": "2",
+    "baths": "2",
+    "sqft": "638",
+    "verifiedDate": "2026-12-03",
+    "url": "",
+    "notes": "",
+    "photo": ""
+  },
+  {
+    "mls": "1359267",
+    "address": "923 E Fir St, Sevierville, TN 37876",
+    "price": "$559,900",
+    "badge": "Active",
+    "beds": "2",
+    "baths": "2",
+    "sqft": "1,284",
+    "verifiedDate": "2026-12-03",
+    "url": "",
+    "notes": "",
+    "photo": ""
+  },
+  {
+    "mls": "1362651",
+    "address": "818 Reagan Circle, Seymour, TN 37865",
+    "price": "$380,000",
+    "badge": "Temp Off Market",
+    "beds": "3",
+    "baths": "2",
+    "sqft": "1,152",
+    "verifiedDate": "2026-12-03",
+    "url": "",
+    "notes": "",
+    "photo": ""
+  },
   {
     "price": "$5,545,000",
     "address": "1451 Baker Rd, Sevierville, TN 37876",
@@ -18,7 +57,7 @@ const SITE_DATA = {
     "url": "",
     "notes": "Two luxury cabins on 17.48 acres with six lots, mountain scenery, an indoor pool, theater room, and room to expand. Details and measurements to be verified by buyers.",
     "mls": "1358597",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03"
   },
   {
     "price": "$1,375,000",
@@ -46,10 +85,10 @@ const SITE_DATA = {
     "url": "",
     "notes": "Updated, furnished condo at Windy Oaks with mountain views, a fireplace, patio, and community pool.",
     "mls": "1354585",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03"
   },
   {
-    "price": "$597,500",
+    "price": "$574,900",
     "address": "4527 E Scenic Dr, Gatlinburg, TN 37738",
     "beds": "4",
     "baths": "3",
@@ -59,10 +98,10 @@ const SITE_DATA = {
     "url": "https://www.homes.com/property/4527-e-scenic-dr-gatlinburg-tn/4kkdtmpxgkzt9/",
     "notes": "Gatlinburg home with four bedrooms, three full baths, a basement garage, and private outdoor space.",
     "mls": "1350152",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03"
   },
   {
-    "price": "$619,900",
+    "price": "$574,900",
     "address": "3851 Mistletoe Loop, Sevierville, TN 37876",
     "beds": "2",
     "baths": "2",
@@ -72,7 +111,7 @@ const SITE_DATA = {
     "url": "https://www.homes.com/property/3851-mistletoe-loop-sevierville-tn/pw3ss7gx5bdr0/",
     "notes": "Private Smoky Mountain Retreat on nearly 2 acres. Cabin living with wooded privacy, fenced yard, and finished basement.",
     "mls": "1352599",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03"
   },
   {
     "price": "$639,500",
@@ -93,15 +132,14 @@ const SITE_DATA = {
     "beds": "5",
     "baths": "5.5",
     "sqft": "3,000",
-    "badge": "Under Contract",
+    "badge": "Sold",
     "photo": "/assets/listings/1338342.jpg",
     "url": "https://www.homes.com/property/1116-greenbriar-village-ln-gatlinburg-tn/tbvvwvz1nznp5/",
     "notes": "Proven Smoky Mountain retreat. Exceptional STR, second home, or private getaway. Prime Gatlinburg location.",
     "mls": "1338342",
-    "verifiedDate": "2026-10-14",
-    "mlsStatus": "Pending - Continue to Show - Inspection",
-    "underContractDate": "2026-09-21",
-    "showingsAllowed": true
+    "verifiedDate": "2026-12-03",
+    "soldDate": "2026-10-23",
+    "representation": "Buyer & seller represented"
   },
   {
     "price": "$1,999,999",
@@ -114,7 +152,7 @@ const SITE_DATA = {
     "url": "https://www.homes.com/property/782-park-vista-way-gatlinburg-tn/b22bvy55zxyzg/",
     "notes": "Luxury Smoky Mountain Lodge. Sleeps 22+. Panoramic views of Gatlinburg, Ober Mountain, and the Smokies.",
     "mls": "1337404",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03"
   },
   {
     "price": "$399,000",
@@ -122,28 +160,30 @@ const SITE_DATA = {
     "beds": "3",
     "baths": "2",
     "sqft": "2,480",
-    "badge": "Active",
+    "badge": "Expired",
     "photo": "/assets/listings/1340549.jpg",
     "url": "https://www.homes.com/property/2812-burnett-dr-kodak-tn/7qjn3jd07bdnp/",
     "notes": "Multigenerational living home on a private mountain top. Great opportunity for the right buyer.",
     "mls": "1340549",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03"
   },
   {
-    "price": "$365,000",
+    "price": "$325,000",
     "address": "3386 Rocky Ridge Rd, Cosby, TN 37722",
     "beds": "2",
     "baths": "2",
     "sqft": "1,120",
-    "badge": "Active",
+    "badge": "Sold",
     "photo": "/assets/listings/1335429.jpg",
     "url": "https://www.homes.com/property/3386-rocky-ridge-rd-cosby-tn/hqpb9lh5x6bd5/",
     "notes": "Charming mountain retreat on 1 flat acre with tranquil creek views. Paved access.",
     "mls": "1335429",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03",
+    "soldDate": "2026-11-25",
+    "representation": "Seller represented"
   },
   {
-    "price": "$245,900",
+    "price": "$244,900",
     "address": "2743 Colonial Dr #205, Pigeon Forge, TN 37863",
     "beds": "1",
     "baths": "1",
@@ -153,7 +193,7 @@ const SITE_DATA = {
     "url": "https://www.homes.com/property/2743-colonial-dr-pigeon-forge-tn-unit-205/hq20mlzc8x698/",
     "notes": "Fully furnished 1BR/1BA condo, sleeps 4. Prime Pigeon Forge location.",
     "mls": "1329401",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03"
   },
   {
     "price": "$467,150",
@@ -161,12 +201,12 @@ const SITE_DATA = {
     "beds": "2",
     "baths": "2",
     "sqft": "1,737",
-    "badge": "Active",
+    "badge": "Expired",
     "photo": "/assets/listings/1332527.jpg",
     "url": "https://www.homes.com/property/2206-castle-rise-way-sevierville-tn/hhx9lkwwxfnz9/",
     "notes": "Charming mountain cabin with vaulted ceilings, stone fireplace, screened porch, and new metal roof. 1.35 acres. Perfect for full-time living or private retreat.",
     "mls": "1332527",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03"
   },
   {
     "price": "$583,500",
@@ -177,12 +217,12 @@ const SITE_DATA = {
     "badge": "Active",
     "photo": "/assets/listings/1353603.jpg",
     "url": "https://www.homes.com/property/503-apple-view-way-sevierville-tn-unit-105/50bj0rg18xn7y/",
-    "notes": "New listing. MLS# 1353603.",
+    "notes": "MLS# 1353603.",
     "mls": "1353603",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03"
   },
   {
-    "price": "$859,500",
+    "price": "$729,000",
     "address": "3158 Nevils Way, Sevierville, TN 37876",
     "beds": "3",
     "baths": "3",
@@ -192,10 +232,10 @@ const SITE_DATA = {
     "url": "https://www.homes.com/property/3158-nevils-way-sevierville-tn/nt2h17g7tfftv/",
     "notes": "MLS# 1346261.",
     "mls": "1346261",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03"
   },
   {
-    "price": "$724,900",
+    "price": "$719,900",
     "address": "852 Bear Run Way, Sevierville, TN 37862",
     "beds": "7",
     "baths": "7",
@@ -205,7 +245,7 @@ const SITE_DATA = {
     "url": "https://www.homes.com/property/852-bear-run-way-sevierville-tn/0vxxxye4yv2g1/",
     "notes": "MLS# 1351920.",
     "mls": "1351920",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03"
   },
   {
     "price": "$945,000",
@@ -262,10 +302,10 @@ const SITE_DATA = {
     "photo": "https://images.homes.com/listings/102/5304526634-942400991/2738-indian-creek-rd-dandridge-tn-primaryphoto.jpg",
     "url": "https://www.homes.com/property/2738-indian-creek-rd-dandridge-tn/m6dff5xrkk3d2/",
     "notes": "Sold — Douglas Lake lakefront on 25+ acres",
-      "mls": "1304140",
-      "soldDate": "2025-07-29",
-      "representation": "Buyer represented",
-      "verifiedDate": "2026-10-14"
+    "mls": "1304140",
+    "soldDate": "2025-07-29",
+    "representation": "Buyer represented",
+    "verifiedDate": "2026-10-14"
   },
   {
     "price": "$340,000",
@@ -431,9 +471,65 @@ const SITE_DATA = {
     "representation": "Buyer represented",
     "mls": "1340656",
     "verifiedDate": "2026-10-14"
+  },
+  {
+    "mls": "1345706",
+    "address": "2215 Cub Circle, Sevierville, TN 37862",
+    "price": "$1,125,000",
+    "beds": "4",
+    "baths": "4 full + 1 half",
+    "sqft": "2,952",
+    "soldDate": "2026-10-16",
+    "verifiedDate": "2026-12-03",
+    "representation": "Buyer represented",
+    "badge": "Sold",
+    "url": "",
+    "photo": "",
+    "notes": ""
+  },
+  {
+    "mls": "1350464",
+    "address": "829 Wehali Tr, Kodak, TN 37764",
+    "price": "$448,000",
+    "beds": "3",
+    "baths": "2",
+    "sqft": "1,600",
+    "soldDate": "2026-10-26",
+    "verifiedDate": "2026-12-03",
+    "representation": "Buyer represented",
+    "badge": "Sold",
+    "url": "",
+    "photo": "",
+    "notes": ""
   }
 ],
   lots: [
+  {
+    "mls": "1360869",
+    "address": "Moonside Lane, Lot 4, Sevierville, TN 37876",
+    "price": "$119,900",
+    "badge": "Active",
+    "beds": "",
+    "baths": "",
+    "sqft": "",
+    "verifiedDate": "2026-12-03",
+    "url": "",
+    "notes": "",
+    "photo": ""
+  },
+  {
+    "mls": "1360878",
+    "address": "2571 Happy Hollow Rd, Sevierville, TN 37862",
+    "price": "$585,000",
+    "badge": "Active",
+    "beds": "",
+    "baths": "",
+    "sqft": "",
+    "verifiedDate": "2026-12-03",
+    "url": "",
+    "notes": "",
+    "photo": ""
+  },
   {
     "price": "$38,000",
     "address": "Bluff Mountain Rd, Sevierville, TN 37862",
@@ -473,7 +569,7 @@ const SITE_DATA = {
     "url": "https://www.homes.com/property/0-graystone-shoals-morristown-tn-unit-1324331/n3khr45tzvnel/",
     "notes": "Serenity Cove on Cherokee Lake. Build your dream home in Morristown's most desirable lakeside community.",
     "mls": "1351860",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03"
   },
   {
     "price": "$120,000",
@@ -486,7 +582,7 @@ const SITE_DATA = {
     "url": "https://www.homes.com/property/0-graystone-shoals-morristown-tn-unit-1324333/6rwze8bchx34e/",
     "notes": "Serenity Cove on Cherokee Lake. Exceptional lakeside building lot in Morristown.",
     "mls": "1351858",
-    "verifiedDate": "2026-10-14"
+    "verifiedDate": "2026-12-03"
   },
   {
     "price": "$15,000",
