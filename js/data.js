@@ -16,9 +16,9 @@ const SITE_DATA = {
     "baths": "2",
     "sqft": "638",
     "verifiedDate": "2026-12-03",
-    "url": "",
+    "url": "https://www.homes.com/property/2340-avon-cir-sevierville-tn/yzbfsbyk6xbe2/",
     "notes": "",
-    "photo": ""
+    "photo": "https://cdn0.photos.sparkplatform.com/knx/20261203153446198185000000.jpg"
   },
   {
     "mls": "1359267",
@@ -29,9 +29,9 @@ const SITE_DATA = {
     "baths": "2",
     "sqft": "1,284",
     "verifiedDate": "2026-12-03",
-    "url": "",
+    "url": "https://www.homes.com/property/923-e-fir-st-sevierville-tn/c4hjybrtggwet/",
     "notes": "",
-    "photo": ""
+    "photo": "https://cdn1.photos.sparkplatform.com/knx/20261017153348993704000000.jpg"
   },
   {
     "mls": "1362651",
@@ -513,9 +513,9 @@ const SITE_DATA = {
     "baths": "",
     "sqft": "",
     "verifiedDate": "2026-12-03",
-    "url": "",
+    "url": "https://www.homes.com/property/0-moonside-ln-sevierville-tn/tg72zzgjj1hwc/",
     "notes": "",
-    "photo": ""
+    "photo": "https://cdn2.photos.sparkplatform.com/knx/20261123193628548157000000.jpg"
   },
   {
     "mls": "1360878",
@@ -526,9 +526,9 @@ const SITE_DATA = {
     "baths": "",
     "sqft": "",
     "verifiedDate": "2026-12-03",
-    "url": "",
+    "url": "https://www.homes.com/property/2571-happy-hollow-rd-sevierville-tn/0k2dq3xm8j356/",
     "notes": "",
-    "photo": ""
+    "photo": "https://cdn2.photos.sparkplatform.com/knx/20261123193344497756000000.jpg"
   },
   {
     "price": "$38,000",
