@@ -5,59 +5,64 @@
 // ═══════════════════════════════════════════════════════════════
 
 const SITE_DATA = {
-  listingsVerifiedDate: "2026-12-03",
+  listingsVerifiedDate: "2026-12-29",
   homes: [
   {
-    "mls": "1363498",
+    "mls": "3643043",
     "address": "2340 Avon Circle, Sevierville, TN 37876",
     "price": "$319,900",
-    "badge": "New",
+    "badge": "Active",
     "beds": "2",
     "baths": "2",
     "sqft": "638",
-    "verifiedDate": "2026-12-03",
+    "verifiedDate": "2026-12-29",
     "url": "https://www.homes.com/property/2340-avon-cir-sevierville-tn/yzbfsbyk6xbe2/",
     "notes": "",
-    "photo": "https://cdn0.photos.sparkplatform.com/knx/20261203153446198185000000.jpg"
+    "photo": "https://cdn0.photos.sparkplatform.com/knx/20261203153446198185000000.jpg",
+    "eastTnMls": "1363498"
   },
   {
-    "mls": "1359267",
+    "mls": "3621848",
     "address": "923 E Fir St, Sevierville, TN 37876",
     "price": "$559,900",
     "badge": "Active",
     "beds": "2",
     "baths": "2",
     "sqft": "1,284",
-    "verifiedDate": "2026-12-03",
+    "verifiedDate": "2026-12-29",
     "url": "https://www.homes.com/property/923-e-fir-st-sevierville-tn/c4hjybrtggwet/",
     "notes": "",
-    "photo": "https://cdn1.photos.sparkplatform.com/knx/20261017153348993704000000.jpg"
+    "photo": "https://cdn1.photos.sparkplatform.com/knx/20261017153348993704000000.jpg",
+    "eastTnMls": "1359267"
   },
   {
-    "mls": "1362651",
+    "mls": "3639027",
     "address": "818 Reagan Circle, Seymour, TN 37865",
     "price": "$380,000",
-    "badge": "Temp Off Market",
+    "badge": "Cancelled",
     "beds": "3",
     "baths": "2",
     "sqft": "1,152",
-    "verifiedDate": "2026-12-03",
+    "verifiedDate": "2026-12-29",
     "url": "",
     "notes": "",
-    "photo": ""
+    "photo": "",
+    "showingsAllowed": false,
+    "eastTnMls": "1362651"
   },
   {
     "price": "$5,545,000",
     "address": "1451 Baker Rd, Sevierville, TN 37876",
-    "beds": "8",
-    "baths": "6 full + 3 half",
+    "beds": "6",
+    "baths": "8 full + 3 half",
     "sqft": "8,400",
     "badge": "Active",
     "photo": "/assets/listings/1358597.jpg",
-    "url": "",
+    "url": "https://www.homes.com/property/1451-baker-rd-sevierville-tn/0fbx4qnmfedh5/",
     "notes": "Two luxury cabins on 17.48 acres with six lots, mountain scenery, an indoor pool, theater room, and room to expand. Details and measurements to be verified by buyers.",
-    "mls": "1358597",
-    "verifiedDate": "2026-12-03"
+    "mls": "3619085",
+    "verifiedDate": "2026-12-29",
+    "eastTnMls": "1358597"
   },
   {
     "price": "$1,375,000",
@@ -82,13 +87,14 @@ const SITE_DATA = {
     "sqft": "888",
     "badge": "Active",
     "photo": "/assets/listings/1354585.jpg",
-    "url": "",
+    "url": "https://www.homes.com/property/616-turkey-nest-rd-gatlinburg-tn-unit-209/65q0vn8crl5l9/",
     "notes": "Updated, furnished condo at Windy Oaks with mountain views, a fireplace, patio, and community pool.",
-    "mls": "1354585",
-    "verifiedDate": "2026-12-03"
+    "mls": "3541434",
+    "verifiedDate": "2026-12-29",
+    "eastTnMls": "1354585"
   },
   {
-    "price": "$574,900",
+    "price": "$524,900",
     "address": "4527 E Scenic Dr, Gatlinburg, TN 37738",
     "beds": "4",
     "baths": "3",
@@ -97,8 +103,9 @@ const SITE_DATA = {
     "photo": "/assets/listings/1350152.jpg",
     "url": "https://www.homes.com/property/4527-e-scenic-dr-gatlinburg-tn/4kkdtmpxgkzt9/",
     "notes": "Gatlinburg home with four bedrooms, three full baths, a basement garage, and private outdoor space.",
-    "mls": "1350152",
-    "verifiedDate": "2026-12-03"
+    "mls": "3645727",
+    "verifiedDate": "2026-12-29",
+    "eastTnMls": "1350152"
   },
   {
     "price": "$574,900",
@@ -106,12 +113,15 @@ const SITE_DATA = {
     "beds": "2",
     "baths": "2",
     "sqft": "2,562",
-    "badge": "Active",
+    "badge": "On Hold",
     "photo": "/assets/listings/1352599.jpg",
     "url": "https://www.homes.com/property/3851-mistletoe-loop-sevierville-tn/pw3ss7gx5bdr0/",
     "notes": "Private Smoky Mountain Retreat on nearly 2 acres. Cabin living with wooded privacy, fenced yard, and finished basement.",
-    "mls": "1352599",
-    "verifiedDate": "2026-12-03"
+    "mls": "3519211",
+    "verifiedDate": "2026-12-29",
+    "eastTnMls": "1352599",
+    "showingsAllowed": false,
+    "mlsStatus": "Coming Soon / Hold"
   },
   {
     "price": "$639,500",
@@ -151,8 +161,9 @@ const SITE_DATA = {
     "photo": "/assets/listings/1337404.jpg",
     "url": "https://www.homes.com/property/782-park-vista-way-gatlinburg-tn/b22bvy55zxyzg/",
     "notes": "Luxury Smoky Mountain Lodge. Sleeps 22+. Panoramic views of Gatlinburg, Ober Mountain, and the Smokies.",
-    "mls": "1337404",
-    "verifiedDate": "2026-12-03"
+    "mls": "3270019",
+    "verifiedDate": "2026-12-29",
+    "eastTnMls": "1337404"
   },
   {
     "price": "$399,000",
@@ -192,8 +203,9 @@ const SITE_DATA = {
     "photo": "/assets/listings/1329401.jpg",
     "url": "https://www.homes.com/property/2743-colonial-dr-pigeon-forge-tn-unit-205/hq20mlzc8x698/",
     "notes": "Fully furnished 1BR/1BA condo, sleeps 4. Prime Pigeon Forge location.",
-    "mls": "1329401",
-    "verifiedDate": "2026-12-03"
+    "mls": "3270016",
+    "verifiedDate": "2026-12-29",
+    "eastTnMls": "1329401"
   },
   {
     "price": "$467,150",
@@ -210,16 +222,17 @@ const SITE_DATA = {
   },
   {
     "price": "$583,500",
-    "address": "503 Apple View Way #105, Pigeon Forge, TN 37862",
+    "address": "503 Apple View Way #105, Sevierville, TN 37862",
     "beds": "3",
     "baths": "3",
     "sqft": "1,976",
     "badge": "Active",
     "photo": "/assets/listings/1353603.jpg",
     "url": "https://www.homes.com/property/503-apple-view-way-sevierville-tn-unit-105/50bj0rg18xn7y/",
-    "notes": "MLS# 1353603.",
-    "mls": "1353603",
-    "verifiedDate": "2026-12-03"
+    "notes": "",
+    "mls": "3528785",
+    "verifiedDate": "2026-12-29",
+    "eastTnMls": "1353603"
   },
   {
     "price": "$729,000",
@@ -230,12 +243,13 @@ const SITE_DATA = {
     "badge": "Active",
     "photo": "/assets/listings/1346261.jpg",
     "url": "https://www.homes.com/property/3158-nevils-way-sevierville-tn/nt2h17g7tfftv/",
-    "notes": "MLS# 1346261.",
-    "mls": "1346261",
-    "verifiedDate": "2026-12-03"
+    "notes": "",
+    "mls": "3270017",
+    "verifiedDate": "2026-12-29",
+    "eastTnMls": "1346261"
   },
   {
-    "price": "$719,900",
+    "price": "$724,900",
     "address": "852 Bear Run Way, Sevierville, TN 37862",
     "beds": "7",
     "baths": "7",
@@ -243,9 +257,10 @@ const SITE_DATA = {
     "badge": "Active",
     "photo": "/assets/listings/1351920.jpg",
     "url": "https://www.homes.com/property/852-bear-run-way-sevierville-tn/0vxxxye4yv2g1/",
-    "notes": "MLS# 1351920.",
-    "mls": "1351920",
-    "verifiedDate": "2026-12-03"
+    "notes": "",
+    "mls": "3513299",
+    "verifiedDate": "2026-12-29",
+    "eastTnMls": "1351920"
   },
   {
     "price": "$945,000",
@@ -505,30 +520,45 @@ const SITE_DATA = {
 ],
   lots: [
   {
-    "mls": "1360869",
+    "mls": "3644071",
+    "address": "558 Golden Harvest Circle, Lot 9, Seymour, TN 37865",
+    "price": "$71,500",
+    "badge": "Active",
+    "beds": "",
+    "baths": "",
+    "sqft": "0.47 Acres",
+    "verifiedDate": "2026-12-29",
+    "url": "https://www.realtracs.com/listings/7788102",
+    "notes": "",
+    "photo": "/assets/listings/3644071.jpg"
+  },
+  {
+    "mls": "3630926",
     "address": "Moonside Lane, Lot 4, Sevierville, TN 37876",
     "price": "$119,900",
     "badge": "Active",
     "beds": "",
     "baths": "",
-    "sqft": "",
-    "verifiedDate": "2026-12-03",
-    "url": "https://www.homes.com/property/0-moonside-ln-sevierville-tn/tg72zzgjj1hwc/",
+    "sqft": "1.33 Acres",
+    "verifiedDate": "2026-12-29",
+    "url": "https://www.realtracs.com/listings/7705905",
     "notes": "",
-    "photo": "https://cdn2.photos.sparkplatform.com/knx/20261123193628548157000000.jpg"
+    "photo": "https://cdn2.photos.sparkplatform.com/knx/20261123193628548157000000.jpg",
+    "eastTnMls": "1360869"
   },
   {
-    "mls": "1360878",
+    "mls": "3630986",
     "address": "2571 Happy Hollow Rd, Sevierville, TN 37862",
     "price": "$585,000",
     "badge": "Active",
     "beds": "",
     "baths": "",
     "sqft": "",
-    "verifiedDate": "2026-12-03",
+    "verifiedDate": "2026-12-29",
     "url": "https://www.homes.com/property/2571-happy-hollow-rd-sevierville-tn/0k2dq3xm8j356/",
     "notes": "",
-    "photo": "https://cdn2.photos.sparkplatform.com/knx/20261123193344497756000000.jpg"
+    "photo": "https://cdn2.photos.sparkplatform.com/knx/20261123193344497756000000.jpg",
+    "eastTnMls": "1360878"
   },
   {
     "price": "$38,000",
@@ -563,26 +593,28 @@ const SITE_DATA = {
     "address": "Graystone Shoals, Lot 46, Morristown, TN 37814",
     "beds": "",
     "baths": "",
-    "sqft": "0.26 Acres",
+    "sqft": "0.28 Acres",
     "badge": "Active",
     "photo": "/assets/listings/1351860.jpg",
-    "url": "https://www.homes.com/property/0-graystone-shoals-morristown-tn-unit-1324331/n3khr45tzvnel/",
+    "url": "https://www.realtracs.com/listings/7468463",
     "notes": "Serenity Cove on Cherokee Lake. Build your dream home in Morristown's most desirable lakeside community.",
-    "mls": "1351860",
-    "verifiedDate": "2026-12-03"
+    "mls": "3513082",
+    "verifiedDate": "2026-12-29",
+    "eastTnMls": "1351860"
   },
   {
     "price": "$120,000",
     "address": "Graystone Shoals, Lot 47, Morristown, TN 37814",
     "beds": "",
     "baths": "",
-    "sqft": "0.28 Acres",
+    "sqft": "0.25 Acres",
     "badge": "Active",
     "photo": "/assets/listings/1351858.jpg",
-    "url": "https://www.homes.com/property/0-graystone-shoals-morristown-tn-unit-1324333/6rwze8bchx34e/",
+    "url": "https://www.realtracs.com/listings/7469125",
     "notes": "Serenity Cove on Cherokee Lake. Exceptional lakeside building lot in Morristown.",
-    "mls": "1351858",
-    "verifiedDate": "2026-12-03"
+    "mls": "3513314",
+    "verifiedDate": "2026-12-29",
+    "eastTnMls": "1351858"
   },
   {
     "price": "$15,000",
